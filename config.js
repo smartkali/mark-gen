@@ -15,9 +15,9 @@ window.PORTAL_CONFIG = {
 
   /* CHANGE 2: university details. Shown on the verification page and marksheet. */
   university: {
-    name: "SAMPLE UNIVERSITY OF TECHNOLOGY",
-    sealName: "SAMPLE UNIVERSITY",            // short name used in watermark emblem
-    city: "Sample City (U.P.)",               // used in watermark emblem
+    name: "VEER BAHADUR SINGH PURVANCHAL UNIVERSITY", // full name used in verification page
+    sealName: "VEER BAHADUR SINGH PURVANCHAL UNIVERSITY",            // short name used in watermark emblem
+    city: "JAUNPUR (U.P.)",               // used in watermark emblem
     tagline: "Office of the Controller of Examinations",
     address: "University Campus, Knowledge Park, Sample City - 226 010, State",
     phone: "+91 00000 00000",
